@@ -6,7 +6,7 @@ ScheduleMaster uses the Qt-Library for basically everything. Since Qt is a objec
 These classes are grouped by different roles, what they are needed for, or what their purpose is:
 
 * App
-* [Commands](Code-Documentation/Commands-Classes.md)
+* [Commands](Commands-Classes)
 * DataModels
 * Dialogs
 * ProjectData
